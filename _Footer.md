@@ -1,1 +1,1 @@
-© 2024 TD1 Langage de balisage léger. 
+© 2024 TD1 Langages de balisage léger. 
