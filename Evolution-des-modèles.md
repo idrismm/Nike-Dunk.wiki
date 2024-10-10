@@ -1,1 +1,0 @@
-[[date-de-sortie-de-la-dunk-high 1985-« orange-acid-wash »-dd9404-800.webp|frame]]
