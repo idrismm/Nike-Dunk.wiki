@@ -2,9 +2,7 @@
 
 ===<big> [[1. L'histoire de la dunk | https://github.com/idrismm/Nike-Dunk/wiki/L'histoire-de-la-Nike-Dunk]] </big>===
 
- 
-
-=== <big> [[https://github.com/idrismm/Nike-Dunk/wiki/L'inspiration-des-chaussures-de-basket%E2%80%90ball-universitaires 2. Culture et Impact]] </big> === 
+===<big> [[2. Culture et Impact | https://github.com/idrismm/Nike-Dunk/wiki/L'inspiration-des-chaussures-de-basket%E2%80%90ball-universitaires]]</big>=== 
 
 === <big> [3. Performances techniques] </big> ===
 
