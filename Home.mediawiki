@@ -6,5 +6,5 @@
 
 === <big> [[3. Performances techniques | https://github.com/idrismm/Nike-Dunk/wiki/Performances-Techniques]] </big> ===
 
-=== <big> [4. Évolution des modèles] </big> === 
+=== <big> [[4. Évolution des modèles | https://github.com/idrismm/Nike-Dunk/wiki/Evolution-des-mod%C3%A8les]] </big> === 
 
