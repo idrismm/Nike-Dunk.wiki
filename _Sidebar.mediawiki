@@ -6,4 +6,4 @@
 
 [https://github.com/idrismm/Nike-Dunk/wiki/Performances-Techniques 3. Performances techniques]
 
-4. Evolution des modèles
+[https://github.com/idrismm/Nike-Dunk/wiki/Evolution-des-mod%C3%A8les 4. Evolution des modèles]
