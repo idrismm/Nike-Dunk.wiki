@@ -20,5 +20,5 @@ Lorsque la Nike Dunk a fait son apparition sur les terrains de basketball en 198
 == De nos jour ==
 
 Aujourd'hui, la Dunk est non seulement un classique du basketball et du skate, mais elle est aussi omniprésente dans la mode contemporaine. Son héritage continue d’inspirer des créateurs et des passionnés, et elle reste un symbole fort de style et d’innovation. C’est incroyable de voir comment une simple chaussure a réussi à évoluer et à s’adapter à différentes cultures au fil des décennies !
-
+[[https://github.com/idrismm/Nike-Dunk/blob/c5229aa3e1450289709ccd7a0e9d19993cf52ebd/nike.jpeg]]
 Bien que la Dunk n'ait pas connu le même succès commercial que d'autres modèles à l'époque, elle a réussi à se forger une identité forte dans le monde du basketball. Sa silhouette unique et ses options de personnalisation ont laissé une empreinte durable, ouvrant la voie à son adoption dans d'autres domaines, notamment le skate et la mode. C'était vraiment le début d'une aventure qui allait transformer la Dunk en une icône culturelle.
