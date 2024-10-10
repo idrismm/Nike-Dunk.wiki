@@ -1,9 +1,9 @@
 = Sommaire =
 
-=== [https://github.com/idrismm/Nike-Dunk/wiki/L'histoire-de-la-Nike-Dunk 1. L'histoire de la Nike Dunk] === 
+[https://github.com/idrismm/Nike-Dunk/wiki/L'histoire-de-la-Nike-Dunk 1. L'histoire de la Nike Dunk] 
 
-=== [https://github.com/idrismm/Nike-Dunk/wiki/L'inspiration-des-chaussures-de-basket%E2%80%90ball-universitaires 2. Culture et Impact] === 
+[https://github.com/idrismm/Nike-Dunk/wiki/L'inspiration-des-chaussures-de-basket%E2%80%90ball-universitaires 2. Culture et Impact] 
 
-=== [https://github.com/idrismm/Nike-Dunk/wiki/Performances-Techniques 3. Performances techniques] ===
+[https://github.com/idrismm/Nike-Dunk/wiki/Performances-Techniques 3. Performances techniques]
 
-=== 4. Evolution des modèles === 
+4. Evolution des modèles
