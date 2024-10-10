@@ -4,7 +4,7 @@
 
 ===<big> [[2. Culture et Impact | https://github.com/idrismm/Nike-Dunk/wiki/L'inspiration-des-chaussures-de-basket%E2%80%90ball-universitaires]]</big>=== 
 
-=== <big> [3. Performances techniques] </big> ===
+=== <big> [[3. Performances techniques | https://github.com/idrismm/Nike-Dunk/wiki/Performances-Techniques]] </big> ===
 
 === <big> [4. Évolution des modèles] </big> === 
 
