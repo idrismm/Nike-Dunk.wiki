@@ -6,11 +6,17 @@
 [https://wethenew.com/blogs/le-blueprint/classiques-peter-moore-air-jordan-1-dunk-logo-jumpman-adidas Peter Moore], Le designer de Nike s'est inspiré des baskets classiques des années 1970 pour créer la Dunk. Il a combiné confort, performance et style pour en faire une chaussure unique.
 
 Les chaussures de basket de Nike qui étaient populaires à l’époque, comme la Legend de 1984, la Terminator de 1985 et la Jordan 1 de 1985 (photo ci-dessous), ont été mélangées pour créer la Dunk. En fait, la Dunk est née très rapidement : elle a été conçue, développée et expédiée en six semaines.
-<gallery>
-[[https://github.com/idrismm/Nike-Dunk/blob/7a33496c8189248282242498361ef43aa74eafff/legend%201984.jpg]]
-[[https://github.com/idrismm/Nike-Dunk/blob/7a33496c8189248282242498361ef43aa74eafff/Terminator%201985.jpg]]
-[[Fichier:Image3.jpg|Légende de l'image 3]]
-</gallery>
+
+{| class="wikitable" 
+| [[https://github.com/idrismm/Nike-Dunk/blob/7a33496c8189248282242498361ef43aa74eafff/legend%201984.jpg|150px|alt=Legend de 1984]]
+| [[https://github.com/idrismm/Nike-Dunk/blob/7a33496c8189248282242498361ef43aa74eafff/Terminator%201985.jpg|150px|alt=Terminator de 1985]]
+| [[https://github.com/idrismm/Nike-Dunk/blob/7a33496c8189248282242498361ef43aa74eafff/Jordan%201%201985.jpg|150px|alt=Jordan 1 de 1985]]
+|-
+| '''Legend de 1984'''
+| '''Terminator de 1985'''
+| '''Jordan 1 de 1985'''
+|}
+
 
 == La première paire de Nike Dunk ==
 
