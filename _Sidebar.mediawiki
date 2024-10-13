@@ -1,24 +1,11 @@
 = [[ Sommaire | https://github.com/idrismm/Nike-Dunk/wiki#user-content-Sommaire]] =
 
-===<big> [[1. L'histoire de la dunk | https://github.com/idrismm/Nike-Dunk/wiki/L'histoire-de-la-Nike-Dunk]] </big>===
-*[[L'histoire|https://github.com/idrismm/Nike-Dunk/wiki/L'histoire-de-la-Nike-Dunk#lhistoire]]
-*[[Le créateur|https://github.com/idrismm/Nike-Dunk/wiki/L'histoire-de-la-Nike-Dunk#le-cr%C3%A9ateur]]
-*[[La première paire de Nike Dunk|https://github.com/idrismm/Nike-Dunk/wiki/L'histoire-de-la-Nike-Dunk#la-premi%C3%A8re-paire-de-nike-dunk]]
+[[1. L'histoire de la dunk | https://github.com/idrismm/Nike-Dunk/wiki/L'histoire-de-la-Nike-Dunk]] 
 
-===<big> [[2. Culture et Impact | https://github.com/idrismm/Nike-Dunk/wiki/L'inspiration-des-chaussures-de-basket%E2%80%90ball-universitaires]]</big>===
-*[[D'où vient le design de la Nike Dunk ?|https://github.com/idrismm/Nike-Dunk/wiki/L'inspiration-des-chaussures-de-basket%E2%80%90ball-universitaires#do%C3%B9-vient-le-design-de-la-nike-dunk-]]
-*[[Universités|https://github.com/idrismm/Nike-Dunk/wiki/L'inspiration-des-chaussures-de-basket%E2%80%90ball-universitaires#do%C3%B9-vient-le-design-de-la-nike-dunk-]]
+[[2. Culture et Impact | https://github.com/idrismm/Nike-Dunk/wiki/L'inspiration-des-chaussures-de-basket%E2%80%90ball-universitaires]]
 
-=== <big> [[3. Performances techniques | https://github.com/idrismm/Nike-Dunk/wiki/Performances-Techniques]] </big> ===
-*[[Confort et qualité des matériaux|https://github.com/idrismm/Nike-Dunk/wiki/L'inspiration-des-chaussures-de-basket%E2%80%90ball-universitaires#do%C3%B9-vient-le-design-de-la-nike-dunk-]]
-*[[Innovations et adaptations|https://github.com/idrismm/Nike-Dunk/wiki/L'inspiration-des-chaussures-de-basket%E2%80%90ball-universitaires#do%C3%B9-vient-le-design-de-la-nike-dunk-]]
+[[3. Performances techniques | https://github.com/idrismm/Nike-Dunk/wiki/Performances-Techniques]] 
 
-=== <big> [[4. Évolution des modèles | https://github.com/idrismm/Nike-Dunk/wiki/Evolution-des-mod%C3%A8les]] </big> === 
-*[[Le commencement|https://github.com/idrismm/Nike-Dunk/wiki/Evolution-des-mod%C3%A8les#le-commencement]]
-*[[La hype des skateurs|https://github.com/idrismm/Nike-Dunk/wiki/Evolution-des-mod%C3%A8les#le-commencement]]
-*[[La prise d'ampleur|https://github.com/idrismm/Nike-Dunk/wiki/Evolution-des-mod%C3%A8les#le-commencement]]
-*[[L'arrivée sur les terrains de basket|https://github.com/idrismm/Nike-Dunk/wiki/Evolution-des-mod%C3%A8les#le-commencement]]
-*[[De nos jours|https://github.com/idrismm/Nike-Dunk/wiki/Evolution-des-mod%C3%A8les#le-commencement]]
-
+[[4. Évolution des modèles | https://github.com/idrismm/Nike-Dunk/wiki/Evolution-des-mod%C3%A8les]] 
 
 
