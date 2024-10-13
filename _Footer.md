@@ -1,1 +1,1 @@
-© 2024 TD1 Langages de balisage léger [[Nike | https://www.nike.com/fr/]] |  [[L'histoire de la Nike Dunk | https://www.nike.com/fr/a/histoire-de-la-nike-dunk]] | [[Modèles Nike Dunk | https://www.nike.com/fr/w/dunk-chaussures-90aohzy7ok]]
+&copy; 2024 TD1 Langages de balisage léger [[Nike | https://www.nike.com/fr/]] |  [[L'histoire de la Nike Dunk | https://www.nike.com/fr/a/histoire-de-la-nike-dunk]] | [[Modèles Nike Dunk | https://www.nike.com/fr/w/dunk-chaussures-90aohzy7ok]]
