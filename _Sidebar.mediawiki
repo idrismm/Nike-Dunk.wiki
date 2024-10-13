@@ -1,4 +1,3 @@
-__TOC__
 = [[ Sommaire | https://github.com/idrismm/Nike-Dunk/wiki#user-content-Sommaire]] =
 
 ===[[1. L'histoire de la dunk | https://github.com/idrismm/Nike-Dunk/wiki/L'histoire-de-la-Nike-Dunk]]===
