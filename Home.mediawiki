@@ -1,7 +1,7 @@
 == Sommaire== 
 
 ===<big> [[1. L'histoire de la dunk | https://github.com/idrismm/Nike-Dunk/wiki/L'histoire-de-la-Nike-Dunk]] </big>===
-==== [[L'histoire|L'histoire]] ====
+==== [[lhistoire|L'histoire]] ====
 ==== [[Le créateur|Le créateur]] ====
 ==== [[La première de la Nike Dunk|La première de la Nike Dunk]] ====
 
